@@ -42,6 +42,8 @@ Override them per environment with `wrangler.jsonc` env blocks or `wrangler secr
 
 Workers Previews do not inherit production vars. Branch Previews use the same public canteen settings from the `previews.vars` block in `wrangler.jsonc`.
 
+Preview URLs are served from `workers.dev` as `<preview-name>-whatthefuckshouldlukashaveforlunch-com.lukas-3fd.workers.dev`. Production stays on the custom domain, with the production `workers.dev` hostname disabled.
+
 ## Development
 
 Requires Node.js 24 or newer.
