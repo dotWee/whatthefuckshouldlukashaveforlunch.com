@@ -61,6 +61,15 @@ The worker exposes a health endpoint at `/healthz`.
 
 ## Deploy
 
+A successful **ci** run on the default branch deploys the Worker with GitHub Actions. You can also run the **deploy** workflow manually from the Actions tab.
+
+The workflow uses these repository secrets:
+
+- `CLOUDFLARE_API_TOKEN`
+- `CLOUDFLARE_ACCOUNT_ID`
+
+Local deploys still work:
+
 ```bash
 npm run deploy
 ```
