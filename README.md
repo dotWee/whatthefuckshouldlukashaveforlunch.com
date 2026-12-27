@@ -61,7 +61,7 @@ The worker exposes a health endpoint at `/healthz`.
 
 ## Deploy
 
-A successful **ci** run on the default branch deploys the Worker with GitHub Actions. You can also run the **deploy** workflow manually from the Actions tab.
+A successful **ci** run on the default branch deploys the Worker with GitHub Actions. You can also run the **deploy** workflow manually from the Actions tab; that path skips CI and deploys the selected ref.
 
 The workflow uses these repository secrets:
 
