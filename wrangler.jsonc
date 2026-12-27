@@ -11,10 +11,8 @@
     }
   ],
   "compatibility_date": "2026-10-14",
-  "compatibility_flags": ["nodejs_compat"],
   "assets": {
-    "directory": "./public",
-    "binding": "ASSETS"
+    "directory": "./public"
   },
   "vars": {
     "CANTEEN_NAME": "OTH Regensburg canteen",
@@ -32,12 +30,5 @@
   },
   "observability": {
     "enabled": true
-  },
-  "rules": [
-    {
-      "type": "Text",
-      "globs": ["**/*.html"],
-      "fallthrough": true
-    }
-  ]
+  }
 }

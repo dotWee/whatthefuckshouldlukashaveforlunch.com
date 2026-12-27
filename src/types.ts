@@ -3,7 +3,6 @@ export type Env = {
   WEEKLY_MENU_URL_TEMPLATE: string;
   TIMEZONE: string;
   HTTP_TIMEOUT_SECONDS: string;
-  ASSETS: Fetcher;
 };
 
 export type CanteenConfig = {
