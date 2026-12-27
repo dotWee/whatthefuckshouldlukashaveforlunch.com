@@ -67,6 +67,8 @@ The worker exposes a health endpoint at `/healthz`.
 
 A successful **ci** run on the default branch deploys the Worker with GitHub Actions. You can also run the **deploy** workflow manually from the Actions tab; that path skips CI and deploys the selected ref.
 
+Pull requests from this repository also get a Worker Preview after **ci** passes. The preview job records the Preview URL as a GitHub Deployment, so the pull request can show **View deployment**. Preview URLs are public on `workers.dev`.
+
 The workflow uses these repository secrets:
 
 - `CLOUDFLARE_API_TOKEN`
