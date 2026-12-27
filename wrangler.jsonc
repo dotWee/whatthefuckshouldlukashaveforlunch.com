@@ -20,6 +20,14 @@
     "TIMEZONE": "Europe/Berlin",
     "HTTP_TIMEOUT_SECONDS": "10"
   },
+  "previews": {
+    "vars": {
+      "CANTEEN_NAME": "OTH Regensburg canteen",
+      "WEEKLY_MENU_URL_TEMPLATE": "http://www.stwno.de/infomax/daten-extern/csv/UNI-R/{weekNumber}.csv",
+      "TIMEZONE": "Europe/Berlin",
+      "HTTP_TIMEOUT_SECONDS": "10"
+    }
+  },
   "observability": {
     "enabled": true
   },

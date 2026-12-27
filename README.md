@@ -40,6 +40,8 @@ Canteen settings live in `wrangler.jsonc` as Worker vars:
 
 Override them per environment with `wrangler.jsonc` env blocks or `wrangler secret` / dashboard variables.
 
+Workers Previews do not inherit production vars. Branch Previews use the same public canteen settings from the `previews.vars` block in `wrangler.jsonc`.
+
 ## Development
 
 Requires Node.js 24 or newer.
